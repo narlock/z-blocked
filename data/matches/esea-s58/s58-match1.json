@@ -1,0 +1,109 @@
+[
+    {
+        "opponentTeamName": "Los Chuditos Fanclub",
+        "opponentScore": 7,
+        "teamScore": 13,
+        "matchPage": "https://www.faceit.com/en/cs2/room/1-4445e280-499d-42d2-8f5a-7c72e7b2209f",
+        "stats": {
+            "team": [
+                {
+                    "username": "BigDilly",
+                    "rank": 1813,
+                    "hltv": 1.53,
+                    "rating": 1.52,
+                    "swing": 6.78,
+                    "kda": "18/11/3",
+                    "adr": 116.3,
+                    "kast": 60
+                },
+                {
+                    "username": "Firebal",
+                    "rank": 1812,
+                    "hltv": 1.1,
+                    "rating": 1.41,
+                    "swing": 4.8,
+                    "kda": "12/10/4",
+                    "adr": 76.2,
+                    "kast": 60
+                },
+                {
+                    "username": "Werydan1",
+                    "rank": 2209,
+                    "hltv": 1.44,
+                    "rating": 1.41,
+                    "swing": 4.78,
+                    "kda": "17/10/3",
+                    "adr": 84.5,
+                    "kast": 60
+                },
+                {
+                    "username": "Wayward",
+                    "rank": 2241,
+                    "hltv": 1.52,
+                    "rating": 1.13,
+                    "swing": 0.14,
+                    "kda": "17/10/7",
+                    "adr": 88.7,
+                    "kast": 60
+                },
+                {
+                    "username": "brong",
+                    "rank": 2149,
+                    "hltv": 0.85,
+                    "rating": 0.89,
+                    "swing": -3.72,
+                    "kda": "11/14/2",
+                    "adr": 50.3,
+                    "kast": 60
+                }
+            ],
+            "opponent": [
+                {
+                    "username": "Vergil",
+                    "rank": 2252,
+                    "rating": 1.2,
+                    "swing": 1.28,
+                    "kda": "11/15/1",
+                    "adr": 72,
+                    "kast": 60
+                },
+                {
+                    "username": "Vergil",
+                    "rank": 2252,
+                    "rating": 1.2,
+                    "swing": 1.28,
+                    "kda": "11/15/1",
+                    "adr": 72,
+                    "kast": 60
+                },
+                {
+                    "username": "Vergil",
+                    "rank": 2252,
+                    "rating": 1.2,
+                    "swing": 1.28,
+                    "kda": "11/15/1",
+                    "adr": 72,
+                    "kast": 60
+                },
+                {
+                    "username": "Vergil",
+                    "rank": 2252,
+                    "rating": 1.2,
+                    "swing": 1.28,
+                    "kda": "11/15/1",
+                    "adr": 72,
+                    "kast": 60
+                },
+                {
+                    "username": "Vergil",
+                    "rank": 2252,
+                    "rating": 1.2,
+                    "swing": 1.28,
+                    "kda": "11/15/1",
+                    "adr": 72,
+                    "kast": 60
+                }
+            ]
+        }
+    }
+]
